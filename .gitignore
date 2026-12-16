@@ -1,0 +1,6 @@
+﻿out/
+*.class
+uploaded_pages/
+.idea/
+*.iml
+.DS_Store

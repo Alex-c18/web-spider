@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Запуск TCP-сервера",
+      "request": "launch",
+      "mainClass": "coursework.server.Server",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "Запуск графического клиента",
+      "request": "launch",
+      "mainClass": "coursework.client.ClientMain",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
